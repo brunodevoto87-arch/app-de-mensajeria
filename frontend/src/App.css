@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+.app-shell{
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+.topbar{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 1.25rem;
+  border-bottom: 1px solid #ddd;
+}
+
+.workspace{
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  flex: -1;
+  min-height: 0;
+}
+.sidebar{
+  border-right: 1px solid #ddd;
+  padding: 1rem;
+  overflow-y: auto;
+}
+.conversation-list{
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.conversation-list button{
+  width: 100%;
+  text-align: left;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid #e5e5e5;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+}
+.conversation-list button.active{
+  border-color: #333;
+  background: #f3f4f6;
+}
+.chat-window{
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  padding: 1rem;
+}
+.message-list{
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding-bottom: 1rem;
+}
+.message{
+  max-width: 70%;
+  padding: 0.6rem 0.85rem;
+  border-radius: 10px;
+}
+.message.mine{
+  align-self: flex-end;
+  background: #dcfce7;
+}
+.message.theirs{
+  align-self: flex-start;
+  background: #f3f4f6;
+}
+.message header{
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-size: 0.8rem;
+  margin-bottom: 0.25rem;
+}
+.message-form{
+  display: flex;
+  gap: 0.5rem;
+  border-top: 1px solid #ddd;
+  padding-top: 0.75rem;
+}
+.message-form input{
+  flex: 1;
+  padding: 0.6rem 0.75rem;
+}
